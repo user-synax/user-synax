@@ -1,6 +1,7 @@
 <div align="center">
   <!-- <img width="640" height="360" alt="KIROKAZE" src="https://github.com/user-attachments/assets/acccea02-dffc-4026-99c5-213e7098a475" /> -->
    <!-- <img src="koi/koi.gif" width="256" alt="My koi" /> -->
+  <img width="1200" height="630" alt="kground" src="https://github.com/user-attachments/assets/f3d1ca99-ca22-48b8-93db-3b5a8f7501a3" />
 </div>
   
 <!-- <div align="center">
@@ -9,7 +10,7 @@
          
 <div align="center">
   
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=user-synax&theme=0)](https://git-wrapped.com/profiles/user-synax)
+<!-- [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=user-synax&theme=0)](https://git-wrapped.com/profiles/user-synax) -->
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://synax.me)
 [![Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/User_Synax)
 [![Telegram](https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/user_synax)
